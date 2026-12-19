@@ -49,8 +49,10 @@ section { padding: 88px 0; }
 .btn-ghost:hover { border-color: var(--accent); filter: none; }
 
 .stores { display: flex; flex-wrap: wrap; gap: 12px; }
-.store { display: inline-flex; flex-direction: column; justify-content: center; min-width: 176px; padding: 10px 20px; border-radius: 12px; background: var(--text); color: #111; text-decoration: none; line-height: 1.2; }
+.store { display: inline-flex; align-items: center; gap: 12px; min-width: 176px; padding: 10px 20px; border-radius: 12px; background: var(--text); color: #111; text-decoration: none; line-height: 1.2; }
 .store:hover { background: #fff; }
+.store-words { display: flex; flex-direction: column; justify-content: center; }
+.store-icon { width: 26px; height: 26px; flex: none; }
 .store-small { font-size: 0.72rem; font-weight: 600; }
 .store-big { font-family: var(--heading); font-weight: 700; font-size: 1.2rem; }
 .store-off { background: transparent; color: var(--muted); border: 1px dashed var(--border); }
