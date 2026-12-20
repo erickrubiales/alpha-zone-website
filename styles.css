@@ -143,6 +143,15 @@ details p { color: var(--text-sec); padding: 0 0 20px; }
 .foot-links, .langs { display: flex; gap: 18px; flex-wrap: wrap; }
 .langs [aria-current] { color: var(--text); font-weight: 700; }
 
+/* Guias: reaproveitam o bloco de recurso (texto + captura); só o cabeçalho e as notas são próprios. */
+.guide-head { padding: 64px 0 8px; }
+.guide-head h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 10px 0 18px; }
+.guide-steps { padding-top: 24px; }
+.guide-steps .feature h2 { font-size: clamp(1.5rem, 3vw, 2rem); max-width: none; }
+.guide-notes { padding: 56px 0; border-top: 1px solid var(--border); }
+.guide-notes ul { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; padding-left: 20px; list-style: disc; color: var(--text-sec); }
+.guide-back { color: var(--accent); }
+
 @media (max-width: 860px) {
   section { padding: 60px 0; }
   .nav { display: none; }
